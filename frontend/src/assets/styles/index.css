@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --color-primary-00: #066b84;
+  --color-primary-01: #16b3b3;
+}
+
+* {
+  letter-spacing: -0.03em;
+  outline: none;
+}
+
+* button {
+  cursor: pointer;
+}
+
+.hidden-scroll::-webkit-scrollbar,
+.cm-scroller::-webkit-scrollbar {
+  display: none;
+}
+
+.hidden-scroll,
+.cm-scroller {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
